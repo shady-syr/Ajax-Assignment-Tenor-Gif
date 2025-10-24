@@ -1,0 +1,49 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#search-section {
+    padding: 20px 0;
+    margin-top: 20px;
+}
+
+.search-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.search-container .form-control {
+    width: 300px !important;
+}
+
+#images-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0% 10%;
+    justify-content: center;
+}
+
+.img-gif {
+    width: 200px;
+    height: 200px;
+    margin: 10px;
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+@media(max-width: 562px) {
+    .img-gif {
+        width: 100%;
+        height: auto;
+    }
+}
